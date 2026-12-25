@@ -4,8 +4,8 @@ Question answering over an archive of 3,048 PDFs in French and English. Every
 answer cites its source documents, and the web app highlights the supporting
 quote on the PDF page.
 
-Built for the "Ask the Archive" challenge at Semaine Info/Log 2026. It scores
-45.00 / 45 on the challenge's 20 sample questions.
+**3rd place** in "Ask the Archive", a campus-wide competition (2026). It scores
+45.00 / 45 on the competition's 20 sample questions.
 
 **[Watch the 2-minute demo](https://youtu.be/lkWiLNiX0Ww)** (in French for now) ·
 **[Read the 2-page report](REPORT.pdf)**
